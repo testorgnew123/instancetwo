@@ -1,0 +1,10 @@
+console.log('Hello from learngcp-484115!');
+console.log('Hello from us-central1!');
+console.log('Hello from us-central1-a!');
+console.log('Hello from instancetwo!');
+console.log('Hello from e2-medium!');
+console.log('Hello from ubuntu-minimal-2204-jammy-v20251217!');
+console.log('Hello from resource:default/secondvpc!');
+console.log('Hello from github.com!');
+console.log('Hello from testorgnew123!');
+console.log('Hello from instancetwo!');

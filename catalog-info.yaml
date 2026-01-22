@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: instancetwo
+  description: GCP compute instance created via Backstage scaffolder
+  tags:
+    - gcp
+    - instance
+    - compute
+spec:
+  type: compute
+  owner: user:guest
+  dependsOn:
+    - resource:default/resource:default/secondvpc
+  lifecycle: experimental
